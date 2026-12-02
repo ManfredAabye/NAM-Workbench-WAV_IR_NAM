@@ -6,6 +6,8 @@ Die Anwendung ermöglicht das Analysieren von NAM-Dateien, das Erzeugen experime
 
 ⚠️ Dieses Programm enthält **keine echte NeuralAmpModeler DSP-Engine** und führt keine NAM-Inferenz durch. Es dient zur Analyse, Dateiverarbeitung und zu experimentellen Gewichtsmodifikationen.
 
+<img src="https://raw.githubusercontent.com/ManfredAabye/NAM-Workbench-WAV_IR_NAM/refs/heads/main/NAM002.png" alt="Project Badge" width="450">
+
 ---
 
 ## Funktionen
@@ -162,7 +164,9 @@ Das Programm lädt keine NAM-Dateien in Echtzeit und interpretiert keine neurona
 
 Für das eigentliche Abhören wird weiterhin benötigt:
 
-- Neural Amp Modeler Plugin
+<img src="https://raw.githubusercontent.com/ManfredAabye/NAM-Workbench-WAV_IR_NAM/refs/heads/main/NeuralAmpModeler.png" alt="Project Badge" width="450">
+
+- Neural Amp Modeler Plugin (Win11 Standalone Version in der ZIP Datei)
 - DIME
 - andere Core-kompatible NAM-Player
 
